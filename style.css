@@ -1,0 +1,51 @@
+body{
+    justify-self: center;
+    display: block;
+    width: 80%; height: 80%; 
+    border: solid 2px rgb(5, 29, 165); border-radius: 10px;
+    overflow: auto;
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: bisque ;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border: solid 2px rgb(5, 29, 165);
+}
+#con{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 10px 5px 10px 5px;
+}
+
+input{
+    box-shadow: 0px 0px 5px rgb(5, 29, 165);
+    border-radius: 5px;
+    border: solid 1px black;
+    
+}
+
+p{
+color: red;
+margin: 5px 0 0 0; 
+font-size: 14px; 
+min-height: 20px;
+}
+
+#chek{
+   position: auto;
+  
+}
+
+#api-result{
+    margin-top: 20px;
+    padding: 15px; 
+    border-radius: 5px; 
+    display: none;
+}

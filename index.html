@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <hr>
+        
+        <h1 id="htg">My homework 7 </h1><br>
+        
+        <span id="info"> Nazir Gates Dev:140 </span>
+        <hr>
+    </div> <br> <br>
+
+
+    <div id="con">
+       
+        <form id="form" >
+            
+            <label for="text">Name:</label>
+            <input type="text" id="name" name="name"><br><br>
+             <p id="name-error"></p>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" autocomplete="email"  ><br><br>
+             <p id="email-error" "></p>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" autocomplete="new-password"  minlength="8"><br><br>
+             <p id="password-error"></p>
+            
+             <label for="date"> Date:</label>
+            <input type="date" name="date" id="date"><br><br>
+             <p id="date-error"></p>
+
+            <label  for="checkbox">18+</label>
+           <input id="chek" type="checkbox" name="age" id="age">
+            <label  for="checkbox">Minor</label>
+           <input id="chek" type="checkbox" name="age" id="age"><br><br>
+        
+            <button id="sub" type="submit" value="Submit">
+                Submit
+            </button>
+        </form>
+    
+    </div>
+<div id="api-result" ></div>
+    <script src="script.js"></script>
+</body>
+</html>
