@@ -1,11 +1,8 @@
+really had fun doing this homework wanted to build from scratch to test my knowlegde and practice 
+
 Build an HTML form with JavaScript validation. Requirements:
 
-
-
-
-
-Accessible HTML form — at least 4 fields, each with a <label for='id'> linked to its input; use appropriate input types (email, text, etc.)
-
+ 
 
 
 Empty field validation — intercept the submit event with event.preventDefault(), check for empty required fields, and show a visible error message in the DOM (not alert())
